@@ -66,7 +66,7 @@ Push the app using `cf push` and visit the app URL to see a simple interactive v
 
 ### Using data services
 
-The third app is in the folder '03-services-redis'.
+The third app is in the folder `03-services-redis`.
 
 Services provide persistent storage and other useful resources for your applications.
 
@@ -90,7 +90,7 @@ The manifest specifies that this app should be bound to the myredis service inst
 
 ### Putting it all together
 
-The fourth app is in the folder '04-learning-api'.
+The fourth app is in the folder `04-learning-api`.
 
 We can put everything we've learned into practice by building our own simple
 machine learning API.
@@ -101,7 +101,7 @@ machine learning API.
 This is a simplified version of [a project](https://github.com/alexkago/ds-cfpylearning)
 by [Alex Kagoshima](http://twitter.com/akagoshima).
 
-**Don't forget to stop all your apps when you are finished with**
+**Don't forget to stop all your apps when you are finished by doing the following:**
 
     $ cf stop myapp
     $ cf stop sinewave
